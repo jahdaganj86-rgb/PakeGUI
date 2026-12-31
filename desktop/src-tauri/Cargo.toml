@@ -9,7 +9,7 @@ edition = "2021"
 tauri-build = { version = "=2.7.6", features = [] }
 
 [dependencies]
-tauri = { version = "=2.12.7", features = [] }
+tauri = { version = "=2.13.1", features = [] }
 tauri-plugin-dialog = "=2.9.0"
 tauri-plugin-fs = "=2.8.0"
 tauri-plugin-http = "=2.9.0"
