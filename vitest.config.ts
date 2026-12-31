@@ -8,6 +8,7 @@ export default defineConfig({
       'bin/**/*.{test,spec}.ts',
       'tests/unit/**/*.{test,spec}.{ts,js}',
       'tests/integration/**/*.{test,spec}.{ts,js}',
+      'desktop/src/**/*.{test,spec}.ts',
     ],
   },
   resolve: {
