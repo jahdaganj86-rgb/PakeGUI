@@ -2,7 +2,7 @@ name: Build Pake Actions Desktop
 
 on:
   push:
-    branches: [main]
+    branches: [main, copilot/pake-actions-windows-build]
     paths:
       - "desktop/**"
       - ".github/workflows/desktop-build.yml"
